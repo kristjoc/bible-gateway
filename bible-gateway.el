@@ -922,7 +922,10 @@ Handling special cases like small-caps LORD or JESUS and UTF-8 encoding."
       ;; Remove any remaining HTML tags
       (replace-all "<[^>]+>" "")
       ;; Fix non-breaking space
-      (replace-all "\\\\302\\\\240" " "))
+      (replace-all "\\\\302\\\\240" " ")
+      ;; Remove all whitespaces if version is CUV(s)
+      (if (string-prefix-p "CUV" bible-gateway-bible-version)
+          (replace-all " " "")))
     ;; Decode HTML entities (if any remain) and trim
     (string-trim (bible-gateway--decode-html (buffer-string)))))
 
