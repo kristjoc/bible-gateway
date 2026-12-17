@@ -51,6 +51,16 @@
 - 
 
 ------
+>
+> [!NOTE]
+> **bible-gateway was presented at EmacsConf 2026** ➜ [bible-gateway: A Two-Edged Sword in Emacs](https://emacsconf.org/2026/talks/bible)
+>
+> **▶ Watch the talk on [YouTube](https://www.youtube.com/watch?v=5Sna_bWCdA0)**
+> 
+> [![Watch the talk on YouTube](https://img.youtube.com/vi/5Sna_bWCdA0/maxresdefault.jpg)](https://www.youtube.com/watch?v=5Sna_bWCdA0)
+> 
+
+------
 
 #### Displaying the Verse of the Day in [emacs-dashboard](https://github.com/emacs-dashboard/emacs-dashboard)
 
